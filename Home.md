@@ -1,7 +1,4 @@
-Welcome to the web-startit-kit wiki  
-  
-"Automation in Front-end development process" by Dalibor Gogic  
-(step by step instalation for windows explained by mladjone)  
+Step by step instalation for windows explained by [@mladjone](https://github.com/mladjone)
   
 > If you are planing to use WEB-STARTIT-KIT, follow all the steps bellow except for each configuration with "(do this EVERY time you're starting a NEW project)" line.
   
