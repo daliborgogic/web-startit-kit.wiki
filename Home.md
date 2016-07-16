@@ -18,9 +18,8 @@ If you are planing to use WEB-STARTIT-KIT, follow all the steps bellow except fo
 7 in cmd type: npm -v (checking the version of npm [it must be present and higher than 3.5.0])  
 8 in cmd type: ```npm init -y``` it should display:  
 
-
-   ``` 
-   {
+``` 
+{
    "name": "your user name",  
    "version": "1.0.0",  
    "description": "",  
@@ -31,8 +30,8 @@ If you are planing to use WEB-STARTIT-KIT, follow all the steps bellow except fo
    "keywords": [],  
    "author": "",  
    "license": "ISC"  
-   }  
-   ```  
+}  
+```  
 
 
 9 in cmd type: npm help json (otvara stranicu na netu sa objasnjenjima vezanim za json)  
