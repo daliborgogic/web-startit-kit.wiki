@@ -7,15 +7,16 @@ Welcome to the web-startit-kit wiki
 If you are planing to use WEB-STARTIT-KIT, follow all the steps bellow except for each configuration with "(do this EVERY time you're starting a NEW project)" line.
 **********
   
--INSTALATION OF NODEJS, NPM & GIT  
-1. goto: nodejs.org  
-2. click: v4.4.7 LTS (downloading nodejs)  
-3. instal nodejs by clicking on a previously downloaded file  
-4. open command prompot: Go to START > RUN > type: cmd  
-5. in cmd type: node -v (checking the version of nodejs [it must be present and higher than 4.0.0])  
-6. in cmd type: npm install npm -g (instaling newest version of npm)  
-7. in cmd type: npm -v (checking the version of npm [it must be present and higher than 3.5.0])  
-8. in cmd type: ```npm init -y``` it should display:  
+### INSTALATION OF NODEJS, NPM & GIT  
+
+1 goto: nodejs.org  
+2 click: v4.4.7 LTS (downloading nodejs)  
+2 instal nodejs by clicking on a previously downloaded file  
+4 open command prompot: Go to START > RUN > type: cmd  
+5 in cmd type: node -v (checking the version of nodejs [it must be present and higher than 4.0.0])  
+6 in cmd type: npm install npm -g (instaling newest version of npm)  
+7 in cmd type: npm -v (checking the version of npm [it must be present and higher than 3.5.0])  
+8 in cmd type: ```npm init -y``` it should display:  
 
 
    ``` 
@@ -34,9 +35,9 @@ If you are planing to use WEB-STARTIT-KIT, follow all the steps bellow except fo
    ```  
 
 
-9. in cmd type: npm help json (otvara stranicu na netu sa objasnjenjima vezanim za json)  
+9 in cmd type: npm help json (otvara stranicu na netu sa objasnjenjima vezanim za json)  
 
-10. goto: git-scm.com  
+10 goto: git-scm.com  
 11. click: Downloads for Windows (downloading git)  
 12. instal git by clicking on a previously downloaded file  
       after instaling git:  
