@@ -1,19 +1,18 @@
 "Automatizacija u Front-end razvojnom procesu" by Dalibor Gogic 
 (step by step instalation for windows explained by mladjone)
 
-***NOTE***
-If you are planing to use WEB-STARTIT-KIT, follow all the steps bellow EXCEPT for each configuration with "(do this EVERY time you're starting a NEW project)" line.
-**********
+>If you are planing to use WEB-STARTIT-KIT, follow all the steps bellow EXCEPT for each configuration with "(do this EVERY time you're starting a NEW project)" line.
 
--INSTALATION OF NODEJS, NPM & GIT
-01. goto: nodejs.org
-02. click: v4.4.7 LTS (downloading nodejs)
-03. instal nodejs by clicking on a previously downloaded file
-04. open command prompot: Go to START > RUN > type: cmd
-05. in cmd type: node -v (checking the version of nodejs [it must be present and higher than 4.0.0])
-06. in cmd type: npm install npm -g (instaling newest version of npm)
-07. in cmd type: npm -v (checking the version of npm [it must be present and higher than 3.5.0])
-08. in cmd type: npm init -y 
+## INSTALATION OF NODEJS, NPM & GIT
+
+1. goto: nodejs.org
+2. click: v4.4.7 LTS (downloading nodejs)
+3. instal nodejs by clicking on a previously downloaded file
+4. open command prompot: Go to START > RUN > type: cmd
+5. in cmd type: node -v (checking the version of nodejs [it must be present and higher than 4.0.0])
+6. in cmd type: npm install npm -g (instaling newest version of npm)
+7. in cmd type: npm -v (checking the version of npm [it must be present and higher than 3.5.0])
+8. in cmd type: npm init -y 
       it should display:
 	"name": "your user name",
 	"version": "1.0.0",
