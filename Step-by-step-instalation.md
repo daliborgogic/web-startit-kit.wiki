@@ -35,7 +35,10 @@
 13. open Git Bash i.e. mingw64 or whatever terminal Git Bash instaled (cmd-Command Prompt is default terminal of Windows OS)
 14. in mingw64 type: git --version (checking the version of git [it must be present and higher than or equal to 2.9.0])
 
--FIRST TIME GIT SETUP (read: https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup OR follow steps from 15-18 for windows x64 os)
+### FIRST TIME GIT SETUP 
+
+(read: https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup OR follow steps from 15-18 for windows x64 os)
+
 15. in mingw64 type: git config --global user.name "Your User Name" (creating your identity [if you pass the --global option you should do this only once])
 16. in mingw64 type: git config --global user.email johndoe@example.com (creating your identity [if you pass the --global option you should do this only once])
 17. in mingw64 type: git config --global core.editor "'C:/Program Files/Sublime Text 3/sublime_text.exe' -multiInst -nosession" (configure text editor that you use)
