@@ -7,14 +7,14 @@ Welcome to the web-startit-kit wiki
   
 ### INSTALATION OF NODEJS, NPM & GIT  
 
-1   goto: [nodejs.org](nodejs.org)  
-2   click: v4.4.7 LTS (downloading nodejs)  
-3   instal nodejs by clicking on a previously downloaded file  
-4   open command prompot: Go to START > RUN > type: cmd
-5   in cmd type: ```node -v``` (checking the version of nodejs [it must be present and higher than 4.0.0])  
-6   in cmd type: ```npm install npm -g``` (instaling newest version of npm)  
-7   in cmd type: ```npm -v``` (checking the version of npm [it must be present and higher than 3.5.0])  
-8   in cmd type: ```npm init -y``` it should display:  
+**1**  Goto: [nodejs.org](nodejs.org)  
+**2**  Click: v4.4.7 LTS (downloading nodejs)  
+**3**  Instal nodejs by clicking on a previously downloaded file  
+**4** Open command prompot: Go to START > RUN > type: cmd
+**5** In cmd type: ```node -v``` (checking the version of nodejs [it must be present and higher than 4.0.0])  
+**6** In cmd type: ```npm install npm -g``` (instaling newest version of npm)  
+**7** In cmd type: ```npm -v``` (checking the version of npm [it must be present and higher than 3.5.0])  
+**8** In cmd type: ```npm init -y``` it should display:  
 
 ``` 
 {
@@ -32,7 +32,7 @@ Welcome to the web-startit-kit wiki
 ```  
 
 
-9   in cmd type: ```npm help json``` (otvara stranicu na netu sa objasnjenjima vezanim za json)  
+**9** In cmd type: ```npm help json``` (otvara stranicu na netu sa objasnjenjima vezanim za json)  
 
 10 goto: [git-scm.com ](git-scm.com )
 11. click: Downloads for Windows (downloading git)  
