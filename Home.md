@@ -10,7 +10,7 @@ Welcome to the web-startit-kit wiki
 1   goto: [nodejs.org](nodejs.org)  
 2   click: v4.4.7 LTS (downloading nodejs)  
 3   instal nodejs by clicking on a previously downloaded file  
-4   open command prompot: Go to START > RUN > type: cmd  
+4   open command prompot: Go to START > RUN > type: cmd
 5   in cmd type: ```node -v``` (checking the version of nodejs [it must be present and higher than 4.0.0])  
 6   in cmd type: ```npm install npm -g``` (instaling newest version of npm)  
 7   in cmd type: ```npm -v``` (checking the version of npm [it must be present and higher than 3.5.0])  
@@ -32,16 +32,16 @@ Welcome to the web-startit-kit wiki
 ```  
 
 
-9   in cmd type: npm help json (otvara stranicu na netu sa objasnjenjima vezanim za json)  
+9   in cmd type: ```npm help json``` (otvara stranicu na netu sa objasnjenjima vezanim za json)  
 
-10 goto: git-scm.com  
+10 goto: [git-scm.com ](git-scm.com )
 11. click: Downloads for Windows (downloading git)  
 12. instal git by clicking on a previously downloaded file  
       after instaling git:  
 	git instalation comes with "Git Bash" program (if you havent changed options in wizadr instalation of git)  
 	Git Bash is simmilar to Command Prompt  
 13. open Git Bash i.e. mingw64 or whatever terminal Git Bash instaled (cmd-Command Prompt is default terminal of Windows OS)  
-14. in mingw64 type: git --version (checking the version of git [it must be present and higher than or equal to 2.9.0])  
+14. in mingw64 type: ```git --version``` (checking the version of git [it must be present and higher than or equal to 2.9.0])  
   
 -FIRST TIME GIT SETUP (read: https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup OR follow steps from 15-18 for windows x64 os)  
 15. in mingw64 type: git config --global user.name "Your User Name" (creating your identity [if you pass the --global option you should do this only once])  
