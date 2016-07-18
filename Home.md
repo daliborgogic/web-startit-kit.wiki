@@ -187,5 +187,6 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
 09. restart PC  
 10. in sublime goto: Preferences > Settings - User  
 11. write: "atomic_save": true  
-12. in terminal type: npm i --msvs_version=2015  
+12. in terminal go to project folder
+13. in terminal type: npm i --msvs_version=2015  
 FINAL STEP. in terminal type: gulp  
