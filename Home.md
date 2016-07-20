@@ -207,8 +207,8 @@ it should display:
       it should display:  
 ```
 	...some realy long message...  
-```
-      if displaying an error:  
+```  
+  if displaying an error:  
 ```  
 " Failed at the sharp@0.15.1 install script 'node-gyp rebuild'. " (usualy common for windows users), follow steps 5-FINAL STEP, otherwise goto FINAL STEP.  
 ```    
@@ -216,7 +216,8 @@ it should display:
 **06** goto: https://www.visualstudio.com/downloads/download-visual-studio-vs#d-build-tools  
 **07** click: Download (downloading Microsoft Build Tools 2015 Update 3)  
 **08** instal previously downloaded file  
-    > note: if .net Framework is required to instal Microsoft Build Tools, go to microsoft site and instal it  
+  > note: if .net Framework is required to instal Microsoft Build Tools, go to microsoft site and instal it
+  
 **09** restart PC  
 **10** in sublime goto: ```Preferences > Settings - User```  
 **11** write: ```"atomic_save": true```  
