@@ -28,7 +28,7 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
 
 **9** In cmd type: ```npm help json``` (otvara stranicu na netu sa objasnjenjima vezanim za json)  
 
-**10** goto: [git-scm.com ](git-scm.com )
+**10** goto: [git-scm.com ](git-scm.com )  
 **11** click: Downloads for Windows (downloading git)  
 **12** instal git by clicking on a previously downloaded file  
       after instaling git:  
