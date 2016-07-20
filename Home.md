@@ -81,7 +81,7 @@ it should display:
 ### INSTALATION OF SASS  
 **01** goto: http://rubyinstaller.org/downloads/  
 **02** choose 2.2.x version of ruby, download and instal it  
-  > ! IMPORTANT ! While following wizard instalation of ruby CHOOSE option "Add Ruby executables to your PATH".  
+  > ! IMPORTANT ! While following wizard instalation of ruby CHOOSE option "Add Ruby executables to your PATH"  
 **03** in terminal type: ```gem install sass```  
       it should display:  
 ```
