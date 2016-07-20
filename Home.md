@@ -224,3 +224,4 @@ it should display:
 **12** in terminal go to project folder  
 **13** in terminal type: ```npm i --msvs_version=2015```  
 **FINAL STEP** in terminal type: ```gulp```  
+  > to stop watching sass files, in terminal press ```ctrl+c```  
