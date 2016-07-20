@@ -128,33 +128,33 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
 **16** /b. in sublime goto: view > sintax > open all with current extencion as... /choose CSS/  
   
 ### INSTALATION OF GULP  
-01. in terminal type: npm rm --global gulp (checking if you have previously installed a version of gulp globally to make sure your old version doesn't collide with gulp-cli)  
-02. in terminal type: npm install --global gulp-cli (instalation of gulp-cli)  
+**01** in terminal type: npm rm --global gulp (checking if you have previously installed a version of gulp globally to make sure your old version doesn't collide with gulp-cli)  
+**02** in terminal type: npm install --global gulp-cli (instalation of gulp-cli)  
       it should display:  
 	C:\Users\Your_User_Name\AppData\Roaming\npm\gulp -> C:\Users\Your_User_Name\AppData\Roaming\npm\node_modules\gulp-cli\bin\gulp.js  
 	C:\Users\Your_User_Name\AppData\Roaming\npm  
 	`-- gulp-cli@1.2.1  
   	+-- archy@1.0.0  
 	...  
-03. in terminal type: gulp -v (checking if corect version of gulp is instaled)  
+**03** in terminal type: gulp -v (checking if corect version of gulp is instaled)  
       it should display:  
 	CLI version 1.2.1  
   
 -GULP SETUP (do this EVERY time you're starting a NEW project)  
-04. Create a gulpfile.js at the root of your project:  
+**04** Create a gulpfile.js at the root of your project:  
       inside of gulpfile.js writte:  
 	var gulp = require('gulp');  
 	gulp.task('default');  
       save file.  
-05. in terminal type: gulp  
+**05** in terminal type: gulp  
       it should display:  
 	Using gulpfile ~\Desktop\Projects\TestingGit\gulpfile.js  
 	Starting 'default'...  
 	Finished 'default' after 99 ms  
-06. in terminal type: npm i -D gulp-sass  
+**06** in terminal type: npm i -D gulp-sass  
       it should display:  
 	...some very long message...  
-07. edit gulpfile.js with:  
+**07** edit gulpfile.js with:  
 	var gulp = require('gulp');  
 	var sass = require('gulp-sass');  
 	gulp.task('sass', function(){  
@@ -165,28 +165,28 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
 	gulp.task('sass:watch', function(){  
 	  gulp.watch('./sass/**/*.scss', ['sass'])  
 	});  
-08. in terminal type: gulp sass:watch ()  
+**08** in terminal type: gulp sass:watch ()  
       it should display:  
 	Using gulpfile ~\Desktop\Projects\TestingGit\gulpfile.js  
 	Starting 'sass:watch'...  
 	Finished 'sass:watch' after 13 ms  
-09. to stop watching sass files, in terminal press ctrl+c  
+**09** to stop watching sass files, in terminal press ctrl+c  
   
 # GO GO WEB STARTIT KIT
-01. in terminal goto: destination folder where you're starting a new project  
-02. in terminal type: git clone https://github.com/daliborgogic/web-startit-kit.git  
-03. in terminal type: nmp i  
+**01** in terminal goto: destination folder where you're starting a new project  
+**02** in terminal type: git clone https://github.com/daliborgogic/web-startit-kit.git  
+**03** in terminal type: nmp i  
       it should display:  
 	...some realy long message...  
-04. if displaying an error: " Failed at the sharp@0.15.1 install script 'node-gyp rebuild'. " (usualy common for windows users), follow steps 5-FINAL STEP, otherwise goto FINAL STEP.  
-05. Fixing error:  
-06. goto: https://www.visualstudio.com/downloads/download-visual-studio-vs#d-build-tools  
-07. click: Download (downloading Microsoft Build Tools 2015 Update 3)  
-08. instal previously downloaded file  
+**04** if displaying an error: " Failed at the sharp@0.15.1 install script 'node-gyp rebuild'. " (usualy common for windows users), follow steps 5-FINAL STEP, otherwise goto FINAL STEP.  
+**05** Fixing error:  
+**06** goto: https://www.visualstudio.com/downloads/download-visual-studio-vs#d-build-tools  
+**07** click: Download (downloading Microsoft Build Tools 2015 Update 3)  
+**08** instal previously downloaded file  
 	note: if .net Framework is required to instal Microsoft Build Tools, go to microsoft site and instal it  
-09. restart PC  
-10. in sublime goto: Preferences > Settings - User  
-11. write: "atomic_save": true  
-12. in terminal go to project folder
-13. in terminal type: npm i --msvs_version=2015  
-FINAL STEP. in terminal type: gulp  
+**09** restart PC  
+**10** in sublime goto: Preferences > Settings - User  
+**11** write: "atomic_save": true  
+**12** in terminal go to project folder
+**13** in terminal type: npm i --msvs_version=2015  
+**FINAL STEP** in terminal type: gulp  
