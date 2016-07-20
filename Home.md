@@ -4,9 +4,9 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
   
 ### INSTALATION OF NODEJS, NPM & GIT  
 
-**1**  Goto: [nodejs.org](nodejs.org)  
-**2**  Click: v4.4.7 LTS (downloading nodejs)  
-**3**  Instal nodejs by clicking on a previously downloaded file  
+**1** Goto: [nodejs.org](nodejs.org)  
+**2** Click: v4.4.7 LTS (downloading nodejs)  
+**3** Instal nodejs by clicking on a previously downloaded file  
 **4** Open command prompot: Go to START > RUN > type: cmd
 **5** In cmd type: ```node -v``` (checking the version of nodejs [it must be present and higher than 4.0.0])  
 **6** In cmd type: ```npm install npm -g``` (instaling newest version of npm)  
