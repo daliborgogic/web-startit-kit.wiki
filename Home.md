@@ -41,11 +41,13 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
 **14** in mingw64 type: ```git --version``` (checking the version of git [it must be present and higher than or equal to 2.9.0])  
   
 ### FIRST TIME GIT SETUP (read: https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup OR follow steps from 15-18 for windows x64 os)  
-**15** in mingw64 type: git config --global user.name "Your User Name" (creating your identity [if you pass the --global option you should do this only once])  
-**16** in mingw64 type: git config --global user.email johndoe@example.com (creating your identity [if you pass the --global option you should do this only once])  
-**17** in mingw64 type: git config --global core.editor "'C:/Program Files/Sublime Text 3/sublime_text.exe' -multiInst -nosession" (configure text editor that you use)  
-**18** in mingw64 type: git config --list (checking your settings)  
-      it should display:  
+**15** in mingw64 type: ```git config --global user.name "Your User Name"``` (creating your identity [if you pass the --global option you should do this only once])  
+**16** in mingw64 type: ```git config --global user.email johndoe@example.com``` (creating your identity [if you pass the --global option you should do this only once])  
+**17** in mingw64 type: ```git config --global core.editor "'C:/Program Files/Sublime Text 3/sublime_text.exe' -multiInst -nosession"``` (configure text editor that you use)  
+**18** in mingw64 type: ```git config --list``` (checking your settings)  
+      it should display: 
+```
+{ 
 	core.symlinks=false  
 	core.autocrlf=true  
 	core.fscache=true  
@@ -61,6 +63,8 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
 	user.email=johndoe@example.com // your email  
 	core.editor='C:/Program Files/Sublime Text 3/sublime_text.exe' -multiInst -nosession // your text editor  
   
+}
+```
 ### GETTING A GIT REPOSITORY (do this EVERY time you're starting a NEW project)  
 **19** in mingw64 type: cd /c/users/desktop/projects/testinggit (goto wherever is the path of your new projet like so: cd /path)  
       it should display something like this:  
