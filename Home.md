@@ -14,7 +14,6 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
 **8** In cmd type: ```npm init -y``` it should display:  
 
 ``` 
-{
    "name": "your user name",  
    "version": "1.0.0",  
    "description": "",  
@@ -24,10 +23,8 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
    },  
    "keywords": [],  
    "author": "",  
-   "license": "ISC"  
-}  
+   "license": "ISC"   
 ```  
-
 
 **9** In cmd type: ```npm help json``` (otvara stranicu na netu sa objasnjenjima vezanim za json)  
 
@@ -63,12 +60,16 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
 	core.editor='C:/Program Files/Sublime Text 3/sublime_text.exe' -multiInst -nosession // your text editor  
 ```
 ### GETTING A GIT REPOSITORY (do this EVERY time you're starting a NEW project)  
-**19** in mingw64 type: cd /c/users/desktop/projects/testinggit (goto wherever is the path of your new projet like so: cd /path)  
+**19** in mingw64 type: ```cd /c/users/desktop/projects/testinggit``` (goto wherever is the path of your new projet like so: ```cd /path```)  
       it should display something like this:  
+```
 	Mladjone@Mladjone-PC MINGW64 ~/Desktop/Projects/TestingGit (thats how you know you're in a right directory)  
-**20** in mingw64 type: git init (Initializing a Repository in an Existing Directory)  
+```
+**20** in mingw64 type: ```git init``` (Initializing a Repository in an Existing Directory)  
       it should display something like this:  
+```
 	Initialized empty Git repository in C:/Users/Mladjone/Desktop/Projects/TestingGit/.git/  
+```
       it also creates hidden folder ".git" inside your chosen destination folder.  
 **21** for futher reference goto: https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository  
   
@@ -82,20 +83,24 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
 **01** goto: http://rubyinstaller.org/downloads/  
 **02** choose 2.2.x version of ruby, download and instal it  
     ! IMPORTANT ! While following wizard instalation of ruby CHOOSE option "Add Ruby executables to your PATH".  
-**03** in terminal type: gem install sass  
+**03** in terminal type: ```gem install sass```  
       it should display:  
+```
 	Successfully installed sass-3.4.22  
 	Parsing documentation for sass-3.4.22  
 	Installing ri documentation for sass-3.4.22  
 	Done installing documentation for sass after 15 seconds  
 	1 gem installed  
-**04** in terminal type: sass -v (double checking if sass is instaled)  
+```
+**04** in terminal type: ```sass -v``` (double checking if sass is instaled)  
       it should display:  
+```
 	Sass 3.4.22 (Selective Steve)  
-  
+```
 ### scss TO css (do this EVERY time you're starting a NEW project)  
 **05** in your project folder create new folder with name "scss"  
 **06** inside of "scss" folder create as many .scss files you like  
+```
       etc:  
 	_base.scss  
 	_mixins.scss  
@@ -104,17 +109,22 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
 	_header.scss  
 	_nav.scss  
 	main.scss  
+```
 **07** don't forget to import your .scss files into main.scss file  
       like so:  
+```
 	@import '_base.scss';  
 	@import '_mixins.scss';  
 	...  
+```
 **08** in terminal type: cd /c/users/desktop/projects/testinggit (goto wherever is the path of your new projet like so: cd /path)  
-**09** in terminal type: sass --watch scss/main.scss:css/main.css (keeping track of your .scss files and converting them in .css automaticly)  
+**09** in terminal type: ```sass --watch scss/main.scss:css/main.css``` (keeping track of your .scss files and converting them in .css automaticly)  
       it should display:  
+```
 	>>> Sass is watching for changes. Press Ctrl-C to stop.  
       	write css/main.css  
       	write css/main.css.map  
+```
       explanation of --watch command:  
 	sass --watch input:output e.i. sass --watch input_folder_name/input_file_name.scss : output_folder_name/output_file_name.css  
 -OPTIONAL: syntax highlighting and tab/code completion for Sass and SCSS files (for sublime text 3 editor)  
@@ -122,40 +132,50 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
 **10** goto: https://packagecontrol.io/installation  
 **11** follow the instruction on the page for instalation of Package Control  
 **12** restart Sublime Text 3  
-**13** in sublime press: ctrl+shift+p (activating Command Palette)  
-**14** in command palette type: Package Control: Install Package  
-**15** search for “Sass” and press Enter  
-**16** /a. in sublime goto: view > sintax > open all with current extencion as... /choose SASS/  
-**16** /b. in sublime goto: view > sintax > open all with current extencion as... /choose CSS/  
+**13** in sublime press: ```ctrl+shift+p``` (activating Command Palette)  
+**14** in command palette type: ```Package Control: Install Package```  
+**15** search for ```“Sass”``` and press Enter  
+**16** /a. in sublime goto: ```view > sintax > open all with current extencion as...``` /choose SASS/  
+**16** /b. in sublime goto: ```view > sintax > open all with current extencion as...``` /choose CSS/  
   
 ### INSTALATION OF GULP  
-**01** in terminal type: npm rm --global gulp (checking if you have previously installed a version of gulp globally to make sure your old version doesn't collide with gulp-cli)  
-**02** in terminal type: npm install --global gulp-cli (instalation of gulp-cli)  
+**01** in terminal type: ```npm rm --global gulp``` (checking if you have previously installed a version of gulp globally to make sure your old version doesn't collide with gulp-cli)  
+**02** in terminal type: ```npm install --global gulp-cli``` (instalation of gulp-cli)  
       it should display:  
+```
 	C:\Users\Your_User_Name\AppData\Roaming\npm\gulp -> C:\Users\Your_User_Name\AppData\Roaming\npm\node_modules\gulp-cli\bin\gulp.js  
 	C:\Users\Your_User_Name\AppData\Roaming\npm  
 	`-- gulp-cli@1.2.1  
   	+-- archy@1.0.0  
 	...  
-**03** in terminal type: gulp -v (checking if corect version of gulp is instaled)  
+```
+**03** in terminal type: ```gulp -v``` (checking if corect version of gulp is instaled)  
       it should display:  
+```
 	CLI version 1.2.1  
-  
--GULP SETUP (do this EVERY time you're starting a NEW project)  
-**04** Create a gulpfile.js at the root of your project:  
+```
+### GULP SETUP (do this EVERY time you're starting a NEW project)  
+**04** Create a ```gulpfile.js``` at the root of your project:  
       inside of gulpfile.js writte:  
+```
 	var gulp = require('gulp');  
 	gulp.task('default');  
+```
       save file.  
-**05** in terminal type: gulp  
+**05** in terminal type: ```gulp```  
       it should display:  
+```
 	Using gulpfile ~\Desktop\Projects\TestingGit\gulpfile.js  
 	Starting 'default'...  
 	Finished 'default' after 99 ms  
-**06** in terminal type: npm i -D gulp-sass  
+```
+**06** in terminal type: ```npm i -D gulp-sass```  
       it should display:  
+```
 	...some very long message...  
-**07** edit gulpfile.js with:  
+```
+**07** edit ```gulpfile.js``` with:  
+```
 	var gulp = require('gulp');  
 	var sass = require('gulp-sass');  
 	gulp.task('sass', function(){  
@@ -166,19 +186,24 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
 	gulp.task('sass:watch', function(){  
 	  gulp.watch('./sass/**/*.scss', ['sass'])  
 	});  
-**08** in terminal type: gulp sass:watch ()  
+```
+**08** in terminal type: ```gulp sass:watch```  
       it should display:  
+```
 	Using gulpfile ~\Desktop\Projects\TestingGit\gulpfile.js  
 	Starting 'sass:watch'...  
 	Finished 'sass:watch' after 13 ms  
-**09** to stop watching sass files, in terminal press ctrl+c  
+```
+**09** to stop watching sass files, in terminal press ```ctrl+c```  
   
 # GO GO WEB STARTIT KIT
 **01** in terminal goto: destination folder where you're starting a new project  
-**02** in terminal type: git clone https://github.com/daliborgogic/web-startit-kit.git  
-**03** in terminal type: nmp i  
+**02** in terminal type: ```git clone https://github.com/daliborgogic/web-startit-kit.git```  
+**03** in terminal type: ```nmp i```  
       it should display:  
+```
 	...some realy long message...  
+```
 **04** if displaying an error: " Failed at the sharp@0.15.1 install script 'node-gyp rebuild'. " (usualy common for windows users), follow steps 5-FINAL STEP, otherwise goto FINAL STEP.  
 **05** Fixing error:  
 **06** goto: https://www.visualstudio.com/downloads/download-visual-studio-vs#d-build-tools  
@@ -186,8 +211,8 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
 **08** instal previously downloaded file  
 	note: if .net Framework is required to instal Microsoft Build Tools, go to microsoft site and instal it  
 **09** restart PC  
-**10** in sublime goto: Preferences > Settings - User  
-**11** write: "atomic_save": true  
+**10** in sublime goto: ```Preferences > Settings - User```  
+**11** write: ```"atomic_save": true```  
 **12** in terminal go to project folder
-**13** in terminal type: npm i --msvs_version=2015  
-**FINAL STEP** in terminal type: gulp  
+**13** in terminal type: ```npm i --msvs_version=2015```  
+**FINAL STEP** in terminal type: ```gulp```  
