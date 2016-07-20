@@ -3,7 +3,6 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
 > If you are planing to use WEB-STARTIT-KIT, follow all the steps bellow except for each configuration with "(do this EVERY time you're starting a NEW project)" line.
   
 ### INSTALATION OF NODEJS, NPM & GIT  
-
 **1** Goto: [nodejs.org](nodejs.org)  
 **2** Click: v4.4.7 LTS (downloading nodejs)  
 **3** Instal nodejs by clicking on a previously downloaded file  
@@ -76,13 +75,13 @@ it should display:
 ### INSTALATION OF PYTHON  
 **01** goto: https://www.python.org/downloads/windows/  
 **02** choose 2.7.x version of python, download and instal it  
-    ! IMPORTANT ! while following wizard instalation of python choose C:/phyton27 destination path and also the option "Add python.exe to Path"  
+  > ! IMPORTANT ! while following wizard instalation of python choose C:/phyton27 destination path and also the option "Add python.exe to Path"  
 **03** if needed path settins can be found on: http://stackoverflow.com/questions/3701646/how-to-add-to-the-pythonpath-in-windows-7  
 
 ### INSTALATION OF SASS  
 **01** goto: http://rubyinstaller.org/downloads/  
 **02** choose 2.2.x version of ruby, download and instal it  
-    ! IMPORTANT ! While following wizard instalation of ruby CHOOSE option "Add Ruby executables to your PATH".  
+  > ! IMPORTANT ! While following wizard instalation of ruby CHOOSE option "Add Ruby executables to your PATH".  
 **03** in terminal type: ```gem install sass```  
       it should display:  
 ```
@@ -129,7 +128,7 @@ it should display:
       explanation of --watch command:  
 	sass --watch input:output e.i. sass --watch input_folder_name/input_file_name.scss : output_folder_name/output_file_name.css  
 -OPTIONAL: syntax highlighting and tab/code completion for Sass and SCSS files (for sublime text 3 editor)  
-      note: If your .scss files are presenting as text files with no auto completion folow the steps from 10-16/a OR set it to act as .css files by using ONLY step 16/b  
+     >  note: If your .scss files are presenting as text files with no auto completion folow the steps from 10-16/a OR set it to act as .css files by using ONLY step 16/b  
 **10** goto: https://packagecontrol.io/installation  
 **11** follow the instruction on the page for instalation of Package Control  
 **12** restart Sublime Text 3  
@@ -162,7 +161,7 @@ it should display:
 ```
 	var gulp = require('gulp');  
 	gulp.task('default');  
-```
+```  
       save file.  
 **05** in terminal type: ```gulp```  
       it should display:  
@@ -206,15 +205,18 @@ it should display:
 ```
 	...some realy long message...  
 ```
-**04** if displaying an error: " Failed at the sharp@0.15.1 install script 'node-gyp rebuild'. " (usualy common for windows users), follow steps 5-FINAL STEP, otherwise goto FINAL STEP.  
+**04** if displaying an error:  
+```  
+" Failed at the sharp@0.15.1 install script 'node-gyp rebuild'. " (usualy common for windows users), follow steps 5-FINAL STEP, otherwise goto FINAL STEP.  
+```    
 **05** Fixing error:  
 **06** goto: https://www.visualstudio.com/downloads/download-visual-studio-vs#d-build-tools  
 **07** click: Download (downloading Microsoft Build Tools 2015 Update 3)  
 **08** instal previously downloaded file  
-	note: if .net Framework is required to instal Microsoft Build Tools, go to microsoft site and instal it  
+    > note: if .net Framework is required to instal Microsoft Build Tools, go to microsoft site and instal it  
 **09** restart PC  
 **10** in sublime goto: ```Preferences > Settings - User```  
 **11** write: ```"atomic_save": true```  
-**12** in terminal go to project folder
+**12** in terminal go to project folder  
 **13** in terminal type: ```npm i --msvs_version=2015```  
 **FINAL STEP** in terminal type: ```gulp```  
