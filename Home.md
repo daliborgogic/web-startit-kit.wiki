@@ -1,6 +1,6 @@
 Step by step instalation for windows explained by [@mladjone](https://github.com/mladjone)
   
-## > If you are planing to use WEB-STARTIT-KIT, follow all the steps bellow EXCEPT for each configuration with "(do this EVERY time you're starting a NEW project)" line.
+ > ## If you are planing to use WEB-STARTIT-KIT, follow all the steps bellow EXCEPT for each configuration with "(do this EVERY time you're starting a NEW project)" line.
   
 ### INSTALATION OF NODEJS, NPM & GIT  
 **1** Goto: [nodejs.org](nodejs.org)  
