@@ -24,7 +24,7 @@ it should display:
    "author": "",  
    "license": "ISC"   
 ```  
-**9** In cmd type: ```npm help json``` (otvara stranicu na netu sa objasnjenjima vezanim za json)  
+**9** In cmd type: ```npm help json``` (opens a page on web with explanations for json)  
 **10** goto: [git-scm.com ](git-scm.com )  
 **11** click: Downloads for Windows (downloading git)  
 **12** instal git by clicking on a previously downloaded file  
