@@ -124,10 +124,10 @@ it should display:
 	>>> Sass is watching for changes. Press Ctrl-C to stop.  
       	write css/main.css  
       	write css/main.css.map  
-```
-      explanation of --watch command:  
+```  
+    >  explanation of --watch command:  
 	sass --watch input:output e.i. sass --watch input_folder_name/input_file_name.scss : output_folder_name/output_file_name.css  
--OPTIONAL: syntax highlighting and tab/code completion for Sass and SCSS files (for sublime text 3 editor)  
+#### OPTIONAL: syntax highlighting and tab/code completion for Sass and SCSS files (for sublime text 3 editor)  
      >  note: If your .scss files are presenting as text files with no auto completion folow the steps from 10-16/a OR set it to act as .css files by using ONLY step 16/b  
 **10** goto: https://packagecontrol.io/installation  
 **11** follow the instruction on the page for instalation of Package Control  
@@ -200,12 +200,13 @@ it should display:
 # GO GO WEB STARTIT KIT
 **01** in terminal goto: destination folder where you're starting a new project  
 **02** in terminal type: ```git clone https://github.com/daliborgogic/web-startit-kit.git```  
-**03** in terminal type: ```nmp i```  
+**03** in terminal go to project folder  
+**04** in terminal type: ```nmp i```  
       it should display:  
 ```
 	...some realy long message...  
 ```
-**04** if displaying an error:  
+      if displaying an error:  
 ```  
 " Failed at the sharp@0.15.1 install script 'node-gyp rebuild'. " (usualy common for windows users), follow steps 5-FINAL STEP, otherwise goto FINAL STEP.  
 ```    
