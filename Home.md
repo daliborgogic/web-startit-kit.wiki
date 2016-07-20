@@ -47,7 +47,6 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
 **18** in mingw64 type: ```git config --list``` (checking your settings)  
       it should display: 
 ```
-{ 
 	core.symlinks=false  
 	core.autocrlf=true  
 	core.fscache=true  
@@ -62,8 +61,6 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
 	user.name=Your User Name // your user name  
 	user.email=johndoe@example.com // your email  
 	core.editor='C:/Program Files/Sublime Text 3/sublime_text.exe' -multiInst -nosession // your text editor  
-  
-}
 ```
 ### GETTING A GIT REPOSITORY (do this EVERY time you're starting a NEW project)  
 **19** in mingw64 type: cd /c/users/desktop/projects/testinggit (goto wherever is the path of your new projet like so: cd /path)  
