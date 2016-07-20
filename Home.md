@@ -31,20 +31,20 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
 
 **9** In cmd type: ```npm help json``` (otvara stranicu na netu sa objasnjenjima vezanim za json)  
 
-10 goto: [git-scm.com ](git-scm.com )
-11. click: Downloads for Windows (downloading git)  
-12. instal git by clicking on a previously downloaded file  
+**10** goto: [git-scm.com ](git-scm.com )
+**11** click: Downloads for Windows (downloading git)  
+**12** instal git by clicking on a previously downloaded file  
       after instaling git:  
 	git instalation comes with "Git Bash" program (if you havent changed options in wizadr instalation of git)  
 	Git Bash is simmilar to Command Prompt  
-13. open Git Bash i.e. mingw64 or whatever terminal Git Bash instaled (cmd-Command Prompt is default terminal of Windows OS)  
-14. in mingw64 type: ```git --version``` (checking the version of git [it must be present and higher than or equal to 2.9.0])  
+**13** open Git Bash i.e. mingw64 or whatever terminal Git Bash instaled (cmd-Command Prompt is default terminal of Windows OS)  
+**14** in mingw64 type: ```git --version``` (checking the version of git [it must be present and higher than or equal to 2.9.0])  
   
 ### FIRST TIME GIT SETUP (read: https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup OR follow steps from 15-18 for windows x64 os)  
-15. in mingw64 type: git config --global user.name "Your User Name" (creating your identity [if you pass the --global option you should do this only once])  
-16. in mingw64 type: git config --global user.email johndoe@example.com (creating your identity [if you pass the --global option you should do this only once])  
-17. in mingw64 type: git config --global core.editor "'C:/Program Files/Sublime Text 3/sublime_text.exe' -multiInst -nosession" (configure text editor that you use)  
-18. in mingw64 type: git config --list (checking your settings)  
+**15** in mingw64 type: git config --global user.name "Your User Name" (creating your identity [if you pass the --global option you should do this only once])  
+**16** in mingw64 type: git config --global user.email johndoe@example.com (creating your identity [if you pass the --global option you should do this only once])  
+**17** in mingw64 type: git config --global core.editor "'C:/Program Files/Sublime Text 3/sublime_text.exe' -multiInst -nosession" (configure text editor that you use)  
+**18** in mingw64 type: git config --list (checking your settings)  
       it should display:  
 	core.symlinks=false  
 	core.autocrlf=true  
@@ -62,39 +62,39 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
 	core.editor='C:/Program Files/Sublime Text 3/sublime_text.exe' -multiInst -nosession // your text editor  
   
 ### GETTING A GIT REPOSITORY (do this EVERY time you're starting a NEW project)  
-19. in mingw64 type: cd /c/users/desktop/projects/testinggit (goto wherever is the path of your new projet like so: cd /path)  
+**19** in mingw64 type: cd /c/users/desktop/projects/testinggit (goto wherever is the path of your new projet like so: cd /path)  
       it should display something like this:  
 	Mladjone@Mladjone-PC MINGW64 ~/Desktop/Projects/TestingGit (thats how you know you're in a right directory)  
-20. in mingw64 type: git init (Initializing a Repository in an Existing Directory)  
+**20** in mingw64 type: git init (Initializing a Repository in an Existing Directory)  
       it should display something like this:  
 	Initialized empty Git repository in C:/Users/Mladjone/Desktop/Projects/TestingGit/.git/  
       it also creates hidden folder ".git" inside your chosen destination folder.  
-21. for futher reference goto: https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository  
+**21** for futher reference goto: https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository  
   
 ### INSTALATION OF PYTHON  
-01. goto: https://www.python.org/downloads/windows/  
-02. choose 2.7.x version of python, download and instal it  
+**01** goto: https://www.python.org/downloads/windows/  
+**02** choose 2.7.x version of python, download and instal it  
     ! IMPORTANT ! while following wizard instalation of python choose C:/phyton27 destination path and also the option "Add python.exe to Path"  
-03. if needed path settins can be found on: http://stackoverflow.com/questions/3701646/how-to-add-to-the-pythonpath-in-windows-7  
+**03** if needed path settins can be found on: http://stackoverflow.com/questions/3701646/how-to-add-to-the-pythonpath-in-windows-7  
 
 ### INSTALATION OF SASS  
-01. goto: http://rubyinstaller.org/downloads/  
-02. choose 2.2.x version of ruby, download and instal it  
+**01** goto: http://rubyinstaller.org/downloads/  
+**02** choose 2.2.x version of ruby, download and instal it  
     ! IMPORTANT ! While following wizard instalation of ruby CHOOSE option "Add Ruby executables to your PATH".  
-03. in terminal type: gem install sass  
+**03** in terminal type: gem install sass  
       it should display:  
 	Successfully installed sass-3.4.22  
 	Parsing documentation for sass-3.4.22  
 	Installing ri documentation for sass-3.4.22  
 	Done installing documentation for sass after 15 seconds  
 	1 gem installed  
-04. in terminal type: sass -v (double checking if sass is instaled)  
+**04** in terminal type: sass -v (double checking if sass is instaled)  
       it should display:  
 	Sass 3.4.22 (Selective Steve)  
   
 ### scss TO css (do this EVERY time you're starting a NEW project)  
-05. in your project folder create new folder with name "scss"  
-06. inside of "scss" folder create as many .scss files you like  
+**05** in your project folder create new folder with name "scss"  
+**06** inside of "scss" folder create as many .scss files you like  
       etc:  
 	_base.scss  
 	_mixins.scss  
@@ -103,13 +103,13 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
 	_header.scss  
 	_nav.scss  
 	main.scss  
-07. don't forget to import your .scss files into main.scss file  
+**07** don't forget to import your .scss files into main.scss file  
       like so:  
 	@import '_base.scss';  
 	@import '_mixins.scss';  
 	...  
-08. in terminal type: cd /c/users/desktop/projects/testinggit (goto wherever is the path of your new projet like so: cd /path)  
-09. in terminal type: sass --watch scss/main.scss:css/main.css (keeping track of your .scss files and converting them in .css automaticly)  
+**08** in terminal type: cd /c/users/desktop/projects/testinggit (goto wherever is the path of your new projet like so: cd /path)  
+**09** in terminal type: sass --watch scss/main.scss:css/main.css (keeping track of your .scss files and converting them in .css automaticly)  
       it should display:  
 	>>> Sass is watching for changes. Press Ctrl-C to stop.  
       	write css/main.css  
@@ -118,14 +118,14 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
 	sass --watch input:output e.i. sass --watch input_folder_name/input_file_name.scss : output_folder_name/output_file_name.css  
 -OPTIONAL: syntax highlighting and tab/code completion for Sass and SCSS files (for sublime text 3 editor)  
       note: If your .scss files are presenting as text files with no auto completion folow the steps from 10-16/a OR set it to act as .css files by using ONLY step 16/b  
-10. goto: https://packagecontrol.io/installation  
-11. follow the instruction on the page for instalation of Package Control  
-12. restart Sublime Text 3  
-13. in sublime press: ctrl+shift+p (activating Command Palette)  
-14. in command palette type: Package Control: Install Package  
-15. search for “Sass” and press Enter  
-16/a. in sublime goto: view > sintax > open all with current extencion as... /choose SASS/  
-16/b. in sublime goto: view > sintax > open all with current extencion as... /choose CSS/  
+**10** goto: https://packagecontrol.io/installation  
+**11** follow the instruction on the page for instalation of Package Control  
+**12** restart Sublime Text 3  
+**13** in sublime press: ctrl+shift+p (activating Command Palette)  
+**14** in command palette type: Package Control: Install Package  
+**15** search for “Sass” and press Enter  
+**16** /a. in sublime goto: view > sintax > open all with current extencion as... /choose SASS/  
+**16** /b. in sublime goto: view > sintax > open all with current extencion as... /choose CSS/  
   
 ### INSTALATION OF GULP  
 01. in terminal type: npm rm --global gulp (checking if you have previously installed a version of gulp globally to make sure your old version doesn't collide with gulp-cli)  
