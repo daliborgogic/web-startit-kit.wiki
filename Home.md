@@ -40,7 +40,7 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
 13. open Git Bash i.e. mingw64 or whatever terminal Git Bash instaled (cmd-Command Prompt is default terminal of Windows OS)  
 14. in mingw64 type: ```git --version``` (checking the version of git [it must be present and higher than or equal to 2.9.0])  
   
--FIRST TIME GIT SETUP (read: https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup OR follow steps from 15-18 for windows x64 os)  
+### FIRST TIME GIT SETUP (read: https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup OR follow steps from 15-18 for windows x64 os)  
 15. in mingw64 type: git config --global user.name "Your User Name" (creating your identity [if you pass the --global option you should do this only once])  
 16. in mingw64 type: git config --global user.email johndoe@example.com (creating your identity [if you pass the --global option you should do this only once])  
 17. in mingw64 type: git config --global core.editor "'C:/Program Files/Sublime Text 3/sublime_text.exe' -multiInst -nosession" (configure text editor that you use)  
@@ -61,7 +61,7 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
 	user.email=johndoe@example.com // your email  
 	core.editor='C:/Program Files/Sublime Text 3/sublime_text.exe' -multiInst -nosession // your text editor  
   
--GETTING A GIT REPOSITORY (do this EVERY time you're starting a NEW project)  
+### GETTING A GIT REPOSITORY (do this EVERY time you're starting a NEW project)  
 19. in mingw64 type: cd /c/users/desktop/projects/testinggit (goto wherever is the path of your new projet like so: cd /path)  
       it should display something like this:  
 	Mladjone@Mladjone-PC MINGW64 ~/Desktop/Projects/TestingGit (thats how you know you're in a right directory)  
@@ -71,13 +71,13 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
       it also creates hidden folder ".git" inside your chosen destination folder.  
 21. for futher reference goto: https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository  
   
--INSTALATION OF PYTHON  
+### INSTALATION OF PYTHON  
 01. goto: https://www.python.org/downloads/windows/  
 02. choose 2.7.x version of python, download and instal it  
     ! IMPORTANT ! while following wizard instalation of python choose C:/phyton27 destination path and also the option "Add python.exe to Path"  
 03. if needed path settins can be found on: http://stackoverflow.com/questions/3701646/how-to-add-to-the-pythonpath-in-windows-7  
 
--INSTALATION OF SASS  
+### INSTALATION OF SASS  
 01. goto: http://rubyinstaller.org/downloads/  
 02. choose 2.2.x version of ruby, download and instal it  
     ! IMPORTANT ! While following wizard instalation of ruby CHOOSE option "Add Ruby executables to your PATH".  
@@ -92,7 +92,7 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
       it should display:  
 	Sass 3.4.22 (Selective Steve)  
   
--scss TO css (do this EVERY time you're starting a NEW project)  
+### scss TO css (do this EVERY time you're starting a NEW project)  
 05. in your project folder create new folder with name "scss"  
 06. inside of "scss" folder create as many .scss files you like  
       etc:  
@@ -127,7 +127,7 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
 16/a. in sublime goto: view > sintax > open all with current extencion as... /choose SASS/  
 16/b. in sublime goto: view > sintax > open all with current extencion as... /choose CSS/  
   
--INSTALATION OF GULP  
+### INSTALATION OF GULP  
 01. in terminal type: npm rm --global gulp (checking if you have previously installed a version of gulp globally to make sure your old version doesn't collide with gulp-cli)  
 02. in terminal type: npm install --global gulp-cli (instalation of gulp-cli)  
       it should display:  
@@ -172,7 +172,7 @@ Step by step instalation for windows explained by [@mladjone](https://github.com
 	Finished 'sass:watch' after 13 ms  
 09. to stop watching sass files, in terminal press ctrl+c  
   
----GO GO WEB STARTIT KIT---  
+# GO GO WEB STARTIT KIT
 01. in terminal goto: destination folder where you're starting a new project  
 02. in terminal type: git clone https://github.com/daliborgogic/web-startit-kit.git  
 03. in terminal type: nmp i  
