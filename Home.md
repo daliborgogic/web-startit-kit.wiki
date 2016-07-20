@@ -75,13 +75,15 @@ it should display:
 ### INSTALATION OF PYTHON  
 **01** goto: https://www.python.org/downloads/windows/  
 **02** choose 2.7.x version of python, download and instal it  
-  > ! IMPORTANT ! while following wizard instalation of python choose C:/phyton27 destination path and also the option "Add python.exe to Path"  
+  > ! IMPORTANT ! while following wizard instalation of python choose C:/phyton27 destination path and also the option "Add python.exe to Path"
+  
 **03** if needed path settins can be found on: http://stackoverflow.com/questions/3701646/how-to-add-to-the-pythonpath-in-windows-7  
 
 ### INSTALATION OF SASS  
 **01** goto: http://rubyinstaller.org/downloads/  
 **02** choose 2.2.x version of ruby, download and instal it  
-  > ! IMPORTANT ! While following wizard instalation of ruby CHOOSE option "Add Ruby executables to your PATH"  
+  > ! IMPORTANT ! While following wizard instalation of ruby CHOOSE option "Add Ruby executables to your PATH"
+  
 **03** in terminal type: ```gem install sass```  
       it should display:  
 ```
